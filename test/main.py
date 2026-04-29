@@ -39,3 +39,7 @@ print("Hello, World!")
 
 # git rm -r --cached . 2>&1 | tail -3 && git add .gitignore test/main.py test/test.sh && git status --short
 # git rm -r --cached --force . 2>&1 | tail -3
+# git add .gitignore test/main.py test/test.sh && git status --short
+# git commit -m "$(cat <<'EOF'
+# git remote add origin https://github.com/Dharkelf/VSCode_projects.git
+# git push -u origin main
