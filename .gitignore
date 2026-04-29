@@ -1,0 +1,14 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# macOS metadata
+.DS_Store
+
+# ChromaDB data
+ChromaDB/
+
+# PDF document folders
+Docs/
+Documents/
